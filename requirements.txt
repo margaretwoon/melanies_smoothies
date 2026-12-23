@@ -1,23 +1,2 @@
-definition_version: 2
-entities:
-  Pending_Smoothies_Order.py:
-    type: streamlit
-    meta:
-      use_mixins:
-        - streamlit_shared
-    identifier:
-      name: JD3SL59SPBZ56GQT
-      database: SMOOTHIES
-      schema: PUBLIC
-mixins:
-  streamlit_shared:
-    artifacts:
-      - pyproject.toml
-      - smoothies_app.py
-      - .streamlit/config.toml
-    title: Pending_Smoothies_Order
-    query_warehouse: COMPUTE_WH
-    compute_pool: SYSTEM_COMPUTE_POOL_CPU
-    artifact_repositories:
-      - SNOWFLAKE.SNOWPARK.PYPI_SHARED_REPOSITORY
-    main_file: smoothies_app.py
+snowflake-snowpark-python
+streamlit
