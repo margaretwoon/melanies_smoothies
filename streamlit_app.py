@@ -2,7 +2,7 @@
 import streamlit as st
 import os
 #from snowflake.snowpark.context import get_active_session
-from snowflake.snowpark.functions import col,
+from snowflake.snowpark.functions import col
 
 # Write directly to the app
 st.title(f":cup_with_straw: Customize Your Smoothis!:cup_with_straw: {st.__version__}")
